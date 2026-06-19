@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 6 Organize Movie Showtimes\bin\Debug\Problem 6 Organize Movie Showtimes.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 6 Organize Movie Showtimes\bin\Debug\Problem 6 Organize Movie Showtimes.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 6 Organize Movie Showtimes\bin\Debug\Problem 6 Organize Movie Showtimes.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 6 Organize Movie Showtimes\obj\Debug\Problem 6 Organize Movie Showtimes.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 6 Organize Movie Showtimes\obj\Debug\Problem 6 Organize Movie Showtimes.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 6 Organize Movie Showtimes\obj\Debug\Problem 6 Organize Movie Showtimes.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 6 Organize Movie Showtimes\obj\Debug\Problem 6 Organize Movie Showtimes.pdb

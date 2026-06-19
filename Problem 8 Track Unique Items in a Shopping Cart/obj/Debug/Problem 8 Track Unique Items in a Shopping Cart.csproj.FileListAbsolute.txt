@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 8 Track Unique Items in a Shopping Cart\bin\Debug\Problem 8 Track Unique Items in a Shopping Cart.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 8 Track Unique Items in a Shopping Cart\bin\Debug\Problem 8 Track Unique Items in a Shopping Cart.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 8 Track Unique Items in a Shopping Cart\bin\Debug\Problem 8 Track Unique Items in a Shopping Cart.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 8 Track Unique Items in a Shopping Cart\obj\Debug\Problem 8 Track Unique Items in a Shopping Cart.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 8 Track Unique Items in a Shopping Cart\obj\Debug\Problem 8 Track Unique Items in a Shopping Cart.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 8 Track Unique Items in a Shopping Cart\obj\Debug\Problem 8 Track Unique Items in a Shopping Cart.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 8 Track Unique Items in a Shopping Cart\obj\Debug\Problem 8 Track Unique Items in a Shopping Cart.pdb

@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 13 Manage Reserved Seats in a Theater\bin\Debug\Problem 13 Manage Reserved Seats in a Theater.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 13 Manage Reserved Seats in a Theater\bin\Debug\Problem 13 Manage Reserved Seats in a Theater.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 13 Manage Reserved Seats in a Theater\bin\Debug\Problem 13 Manage Reserved Seats in a Theater.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 13 Manage Reserved Seats in a Theater\obj\Debug\Problem 13 Manage Reserved Seats in a Theater.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 13 Manage Reserved Seats in a Theater\obj\Debug\Problem 13 Manage Reserved Seats in a Theater.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 13 Manage Reserved Seats in a Theater\obj\Debug\Problem 13 Manage Reserved Seats in a Theater.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 13 Manage Reserved Seats in a Theater\obj\Debug\Problem 13 Manage Reserved Seats in a Theater.pdb

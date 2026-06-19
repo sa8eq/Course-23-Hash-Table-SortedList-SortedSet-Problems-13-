@@ -1,0 +1,7 @@
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 7 Manage Meeting Times for a Calendar\bin\Debug\Problem 7 Manage Meeting Times for a Calendar.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 7 Manage Meeting Times for a Calendar\bin\Debug\Problem 7 Manage Meeting Times for a Calendar.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 7 Manage Meeting Times for a Calendar\bin\Debug\Problem 7 Manage Meeting Times for a Calendar.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 7 Manage Meeting Times for a Calendar\obj\Debug\Problem 7 Manage Meeting Times for a Calendar.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 7 Manage Meeting Times for a Calendar\obj\Debug\Problem 7 Manage Meeting Times for a Calendar.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 7 Manage Meeting Times for a Calendar\obj\Debug\Problem 7 Manage Meeting Times for a Calendar.exe
+C:\Users\sadeq\Desktop\Road Map\Course 23\Hash Table  SortedList  SortedSet Problems (13)\Problem 7 Manage Meeting Times for a Calendar\obj\Debug\Problem 7 Manage Meeting Times for a Calendar.pdb
